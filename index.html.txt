@@ -1,0 +1,76 @@
+<html>
+<html>
+<head>
+<title>Fashion Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>Fashion Hub</h2>
+
+<ul>
+<li>Home</a></li>
+<li>Men</a></li>
+<li>Women</a></li>
+<li>Kids</a></li>
+<li>Contact</a></li>
+</ul>
+</div>
+
+<div class="banner">
+<h1>New Fashion Collection</h1>
+<p>Upgrade your style today</p>
+</div>
+
+<h2 class="product-title">Products</h2>
+
+<div class="products">
+
+
+
+<div class="card">
+<img src="images/Tshirt.jpg">
+<h3>T-Shirt</h3>
+<p>₹799</p>
+<a href="https://www.flipkart.com" target="_blank">
+<button>Buy Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="images/powder.jpg">
+<h3>Powder</h3>
+<p>₹199</p>
+<a href="https://www.flipkart.com" target="_blank">
+<button>Buy Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="images/jack.jpg">
+<h3>Jacket</h3>
+<p>₹1999</p>
+<a href="https://www.flipkart.com" target="_blank">
+<button>Buy Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="images/perfume.jpg">
+<a href="https://www.flipkart.com" target="_blank">
+<h3>perfume</h3>
+<p>₹1299</p>
+<button>Buy Now</button>
+</a>
+</div>
+
+</div>
+
+<div class="footer">
+<p>© 2026 Fashion Hub | Contact: fashionhub@gmail.com</p>
+</div>
+
+</body>
+</html>
